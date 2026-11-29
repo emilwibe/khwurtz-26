@@ -48,7 +48,8 @@
       <div class="footer-info-container kh-reveal-2">
         <div class="footer-info-contact-container">
           <div class="footer-adress-container">
-            <span class="footer-adress">Kirkebakken 41, 8700<br>Horsens, Denmark</span>
+            <span class="footer-adress">Kirkebakken 41, 8700</span>
+            <span class="footer-adress">Horsens, Denmark</span>
           </div><!--/.footer-adress-container-->
 
           <div class="footer-contact-container" id="footer-contact">
