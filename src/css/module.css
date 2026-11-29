@@ -1291,8 +1291,12 @@
   top: 0;
   width: 100%;
   height: 100%;
-  transition: opacity 1s;
   z-index: -1;
+}
+.flex-stories-inner a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
 }
 .flex-stories-inner a:hover + .flex-slide-container {
   opacity: 1;
@@ -1392,6 +1396,9 @@
   }
   .flex-stories-inner a {
     font-size: 40px;
+  }
+  .flex-stories-inner .flex-slide-container {
+    display: none !important;
   }
 }
 /*! FEATURED LINK */
