@@ -24,6 +24,7 @@
   padding-left: calc(var(--t-spacing-unit) * 1.5);
 }
 .header-global .clock-container time {
+  font-size: 16px;
   text-transform: uppercase;
 }
 .header-global .nav-container {
@@ -109,6 +110,9 @@
 }
 
 /*! NAV PRIMARY */
+#nav-toggle {
+  padding-right: 28px !important;
+}
 .header-global .nav-toggle {
   font-size: 16px;
   padding-right: calc(var(--t-spacing-unit) * 3.75);
