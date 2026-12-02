@@ -1337,6 +1337,10 @@
     height: auto;
   }
   .flex-stories-inner
+    .story-item-Details {
+      text-align: center;
+    }
+  .flex-stories-inner
     .story-item-Details
     .flex-slide-container
     img:nth-child(1) {
@@ -2170,7 +2174,7 @@
 }
 .map-dot-label text {
   font-family: var(--t-font-family);
-  font-size: 16px;
+  font-size: 14px;
   text-transform: uppercase;
 }
 .nav-cols.store-locator-nav {
